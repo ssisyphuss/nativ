@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="styles.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Translate</title>
+    <script type="module" src="/main.js" defer></script>
+  </head>
+  <body>
+    <div class="popup-container">
+      <div class="popup-header">
+        <span class="mode-badge" id="mode-label">Translate</span>
+        <div class="header-right">
+          <span class="copy-badge" id="copy-badge">Copied!</span>
+          <span id="status-text"></span>
+          <button class="close-btn" id="close-btn">&times;</button>
+        </div>
+      </div>
+      <!-- 로딩 상태 -->
+      <div class="result-area loading" id="loading-area">
+        <div class="spinner"></div>
+      </div>
+
+      <!-- 번역 모드 (한국어 입력) -->
+      <div class="result-area" id="translation-result" style="display:none">
+        <div class="result-text"></div>
+      </div>
+
+      <!-- 교정 모드 (영어 입력) -->
+      <div id="correction-result" style="display:none">
+        <div class="score-section">
+          <span class="score-label">Naturalness</span>
+          <div class="score-bar"><div class="score-fill"></div></div>
+          <span class="score-value"></span>
+        </div>
+        <div class="suggestion-section">
+          <span class="section-label">Suggestion</span>
+          <div class="suggestion-text"></div>
+        </div>
+        <div class="explanation-section">
+          <span class="section-label">Why</span>
+          <div class="explanation-text"></div>
+        </div>
+      </div>
+      <div class="action-bar" id="action-bar" style="display:none">
+        <button class="action-btn action-copy" id="copy-btn">Copy</button>
+        <button class="action-btn action-done" id="done-btn"><span class="done-fill" id="done-fill"></span>Done</button>
+      </div>
+    </div>
+  </body>
+</html>

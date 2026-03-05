@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="styles.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>설정</title>
+    <script type="module" src="/settings.js" defer></script>
+  </head>
+  <body>
+    <div class="settings-container">
+      <h1>설정</h1>
+
+      <div class="form-group">
+        <label for="api-key">OpenAI API 키</label>
+        <input type="password" id="api-key" placeholder="sk-..." />
+      </div>
+
+      <div class="form-group">
+        <label for="shortcut">단축키</label>
+        <input type="text" id="shortcut" placeholder="Cmd+Shift+T" readonly />
+        <p class="shortcut-hint">클릭 후 원하는 단축키 조합을 누르세요</p>
+      </div>
+
+      <div class="form-group">
+        <label for="tone">톤</label>
+        <select id="tone">
+          <option value="casual">캐주얼</option>
+          <option value="business">비즈니스</option>
+          <option value="academic">학술적</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="english-variant">영어 변형</label>
+        <select id="english-variant">
+          <option value="american">미국 영어</option>
+          <option value="australian">호주·영국 영어</option>
+        </select>
+      </div>
+
+      <button class="btn-primary" id="save-btn">저장</button>
+      <p class="save-status" id="save-status">설정이 저장되었습니다</p>
+    </div>
+  </body>
+</html>
